@@ -1,0 +1,21 @@
+# Virtual environments (Wipes out the venv folder from screenshot 3)
+# Virtual environments
+myenv/
+venv/
+.venv/
+ENV/
+
+
+# Python caching (Wipes out the __pycache__ from screenshot 1)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Heavy data/sample sets (Wipes out the CSV files from screenshot 2)
+data/
+*.csv
+
+# IDE specific settings
+.vscode/
+.idea/
